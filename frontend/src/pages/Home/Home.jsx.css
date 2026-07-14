@@ -1,0 +1,213 @@
+.home-page {
+  position: relative;
+  min-height: calc(100vh - var(--freq-header-height) - var(--freq-bottom-nav-height) - var(--freq-now-playing-height));
+}
+.feed-tabs {
+  position: fixed;
+  top: var(--freq-header-height);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  z-index: 10;
+  display: flex;
+  background: rgba(9, 9, 14, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.feed-posts {
+  padding-top: 50px;
+}
+.feed-tab-btn {
+  flex: 1;
+  background: none;
+  border: none;
+  color: var(--freq-text-dim);
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: var(--freq-transition);
+  position: relative;
+}
+.feed-tab-btn.active {
+  color: white;
+}
+.feed-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--freq-gradient);
+}
+.feed-loading {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.skeleton-post {
+  height: 120px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--freq-radius-lg);
+  animation: pulse 1.5s infinite;
+}
+.feed-empty {
+  text-align: center;
+  padding: 60px 24px;
+  color: var(--freq-text-secondary);
+}
+.feed-empty svg {
+  margin-bottom: 16px;
+  color: var(--freq-purple-light);
+}
+.fab-post-btn {
+  position: fixed;
+  bottom: calc(var(--freq-bottom-nav-height) + var(--freq-now-playing-height) + 16px);
+  right: calc((100vw - 480px) / 2 + 16px);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--freq-gradient);
+  box-shadow: var(--freq-shadow-lg), var(--freq-shadow-glow-purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 90;
+}
+@media (max-width: 480px) {
+  .fab-post-btn {
+    right: 16px;
+  }
+}
+.fab-post-btn:hover {
+  transform: scale(1.05);
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 200;
+}
+.post-modal {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: var(--freq-radius-lg);
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.modal-header h2 {
+  font-size: 18px;
+}
+.close-btn {
+  background: none;
+  font-size: 18px;
+  color: var(--freq-text-dim);
+}
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.post-textarea {
+  width: 100%;
+  height: 120px;
+  background: var(--freq-bg-input);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--freq-radius-md);
+  color: white;
+  padding: 12px;
+  resize: none;
+  font-family: var(--freq-font-body);
+}
+.track-search-box {
+  position: relative;
+}
+.track-search-results {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  background: var(--freq-bg-elevated);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--freq-radius-md);
+  z-index: 10;
+  max-height: 200px;
+  overflow-y: auto;
+}
+.search-track-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.search-track-item:hover {
+  background: rgba(255,255,255,0.05);
+}
+.search-track-item img {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+.sti-info {
+  display: flex;
+  flex-direction: column;
+}
+.sti-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+.sti-artist {
+  font-size: 11px;
+  color: var(--freq-text-secondary);
+}
+.selected-track-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(124, 58, 237, 0.15);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  padding: 8px 12px;
+  border-radius: var(--freq-radius-md);
+}
+.selected-track-badge img {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+.stb-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.stb-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+.stb-artist {
+  font-size: 11px;
+  color: var(--freq-purple-light);
+}
+.remove-track {
+  background: none;
+  color: var(--freq-text-dim);
+}
+.submit-post-btn {
+  justify-content: center;
+}

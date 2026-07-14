@@ -1,0 +1,137 @@
+.search-page {
+  padding: 16px;
+}
+.search-input-wrapper {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.main-search-input {
+  flex: 1;
+}
+.search-submit-btn {
+  padding: 0 20px;
+  justify-content: center;
+}
+.search-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.filter-btn {
+  background: var(--freq-bg-surface);
+  border: 1px solid rgba(255,255,255,0.05);
+  color: var(--freq-text-dim);
+  padding: 8px 16px;
+  border-radius: var(--freq-radius-full);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: capitalize;
+  transition: var(--freq-transition);
+}
+.filter-btn.active {
+  background: var(--freq-bg-card);
+  color: white;
+  border-color: rgba(255,255,255,0.1);
+}
+.results-loading, .no-results {
+  text-align: center;
+  padding: 40px 0;
+  color: var(--freq-text-dim);
+}
+.results-group {
+  margin-bottom: 28px;
+}
+.results-group h3 {
+  font-size: 13px;
+  color: var(--freq-text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+.artists-results-list, .tracks-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.search-artist-row, .search-track-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 14px;
+  border-radius: var(--freq-radius-md);
+}
+.sar-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--freq-bg-elevated);
+}
+.sar-avatar img {
+  width: 100%; height: 100%; object-fit: cover;
+}
+.sar-avatar-placeholder {
+  width: 100%; height: 100%;
+  background: var(--freq-gradient);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; color: white;
+}
+.sar-info, .str-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sar-name, .str-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+.sar-pop, .str-artist {
+  font-size: 11px;
+  color: var(--freq-text-secondary);
+}
+.str-art {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+.str-add-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--freq-bg-elevated);
+  color: white;
+  font-size: 20px;
+  font-weight: 300;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.str-add-btn:hover {
+  background: var(--freq-purple);
+  border-color: var(--freq-purple-light);
+}
+
+.search-track-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.play-track-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--freq-purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: var(--freq-transition);
+}
+.play-track-btn:hover {
+  transform: scale(1.05);
+  box-shadow: var(--freq-shadow-glow-purple);
+}
+

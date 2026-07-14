@@ -1,0 +1,219 @@
+.quiz-page {
+  padding: 16px;
+}
+.quiz-herofreq {
+  padding: 30px 20px;
+  border-radius: var(--freq-radius-xl);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.4), rgba(236, 72, 153, 0.3));
+  margin-bottom: 24px;
+}
+.quiz-header-badge {
+  display: inline-block;
+  background: var(--freq-pink);
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: var(--freq-radius-full);
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+.quiz-herofreq h1 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.quiz-herofreq p {
+  font-size: 13px;
+  color: var(--freq-text-secondary);
+  margin-bottom: 20px;
+}
+.floating-artists-grid {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.f-artist-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+}
+.start-random-btn {
+  justify-content: center;
+  width: 100%;
+}
+.section-title-sub {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--freq-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+.featured-quizzes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.quiz-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px;
+  border-radius: var(--freq-radius-lg);
+  cursor: pointer;
+}
+.qc-cover {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--freq-radius-md);
+  overflow: hidden;
+  background: var(--freq-bg-elevated);
+}
+.qc-cover img {
+  width: 100%; height: 100%; object-fit: cover;
+}
+.qc-cover-placeholder {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px;
+}
+.qc-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.qc-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+.qc-count {
+  font-size: 11px;
+  color: var(--freq-text-secondary);
+}
+.playing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.timer-ring {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 3.5px solid var(--freq-purple-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.timer-text {
+  font-size: 13px;
+  font-weight: 700;
+}
+.q-progress, .q-streak {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--freq-text-secondary);
+}
+.question-box {
+  padding: 24px 16px;
+  border-radius: var(--freq-radius-xl);
+  text-align: center;
+  margin-bottom: 24px;
+}
+.question-box h2 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.opt-btn {
+  background: var(--freq-bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 16px;
+  border-radius: var(--freq-radius-lg);
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  transition: var(--freq-transition);
+}
+.opt-letter {
+  background: rgba(255, 255, 255, 0.1);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.opt-text {
+  font-size: 14px;
+  font-weight: 600;
+}
+.opt-btn.correct {
+  background: var(--freq-success);
+  border-color: var(--freq-success);
+}
+.opt-btn.wrong {
+  background: var(--freq-error);
+  border-color: var(--freq-error);
+}
+.finish-card {
+  padding: 40px 24px;
+  border-radius: var(--freq-radius-xl);
+  text-align: center;
+}
+.crown-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+.final-score {
+  font-size: 16px;
+  margin-bottom: 24px;
+  color: var(--freq-text-secondary);
+}
+.score-num {
+  color: var(--freq-pink);
+  font-weight: 800;
+  font-size: 24px;
+}
+.play-again-btn {
+  width: 100%;
+  justify-content: center;
+}
+.badges-earned {
+  margin-bottom: 28px;
+}
+.badges-earned h3 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.badges-grid {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+.badge-earned-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.badge-icon-med {
+  font-size: 32px;
+}
+.badge-name {
+  font-size: 11px;
+}
